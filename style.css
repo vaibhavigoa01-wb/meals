@@ -1,0 +1,1521 @@
+/* =========================================
+   RESET
+========================================= */
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    color: #171717;
+
+    background:
+
+        radial-gradient(
+            circle at 15% 15%,
+            #ffffff 0%,
+            #d8d8d8 20%,
+            transparent 40%
+        ),
+
+        radial-gradient(
+            circle at 90% 80%,
+            #bbbbbb 0%,
+            #eeeeee 20%,
+            transparent 40%
+        ),
+
+        linear-gradient(
+            135deg,
+            #eeeeee,
+            #bdbdbd,
+            #f8f8f8,
+            #a8a8a8
+        );
+
+    overflow-x: hidden;
+
+}
+
+
+/* =========================================
+   METALLIC BACKGROUND CIRCLES
+========================================= */
+
+.circle {
+
+    position: fixed;
+
+    border-radius: 50%;
+
+    pointer-events: none;
+
+    z-index: -1;
+
+    opacity: 0.5;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #8d8d8d,
+            #f5f5f5,
+            #6f6f6f
+        );
+
+    box-shadow:
+
+        inset 10px 10px 25px
+        rgba(255,255,255,0.7),
+
+        inset -10px -10px 25px
+        rgba(0,0,0,0.2);
+}
+
+
+.circle-one {
+
+    width: 300px;
+
+    height: 300px;
+
+    top: 100px;
+
+    left: -170px;
+}
+
+
+.circle-two {
+
+    width: 400px;
+
+    height: 400px;
+
+    right: -230px;
+
+    top: 400px;
+}
+
+
+.circle-three {
+
+    width: 220px;
+
+    height: 220px;
+
+    bottom: -100px;
+
+    left: 25%;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.header {
+
+    text-align: center;
+
+    padding: 50px 20px 40px;
+
+    color: white;
+
+    background:
+
+        linear-gradient(
+            135deg,
+            #111111,
+            #414141,
+            #080808
+        );
+
+    border-bottom:
+
+        4px solid #bdbdbd;
+
+    box-shadow:
+
+        0 10px 35px
+        rgba(0,0,0,0.35);
+}
+
+
+.logo-circle {
+
+    width: 72px;
+
+    height: 72px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    font-size: 30px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #8b8b8b,
+            #eeeeee,
+            #656565
+        );
+
+    box-shadow:
+
+        inset 4px 4px 10px
+        rgba(255,255,255,0.7),
+
+        inset -5px -5px 10px
+        rgba(0,0,0,0.45),
+
+        0 8px 20px
+        rgba(0,0,0,0.4);
+}
+
+
+.header h1 {
+
+    margin-top: 20px;
+
+    font-size: 42px;
+
+    letter-spacing: 6px;
+
+    font-weight: 900;
+}
+
+
+.header h1 span {
+
+    color: #aaaaaa;
+
+}
+
+
+.header p {
+
+    margin-top: 10px;
+
+    color: #d1d1d1;
+
+    font-size: 14px;
+
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+
+    width: 92%;
+
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 50px 0 80px;
+
+}
+
+
+/* =========================================
+   SEARCH SECTION
+========================================= */
+
+.search-section {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 15px;
+
+    margin-bottom: 35px;
+
+}
+
+
+.search-box {
+
+    width: 650px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 5px 6px 5px 18px;
+
+    border-radius: 40px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #c4c4c4,
+            #eeeeee
+        );
+
+    border:
+
+        2px solid #777777;
+
+    box-shadow:
+
+        inset 3px 3px 8px
+        rgba(255,255,255,0.8),
+
+        inset -3px -3px 8px
+        rgba(0,0,0,0.15),
+
+        0 10px 25px
+        rgba(0,0,0,0.18);
+}
+
+
+.search-icon {
+
+    font-size: 20px;
+
+}
+
+
+.search-box input {
+
+    flex: 1;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #111111;
+
+    font-size: 15px;
+
+}
+
+
+.search-box input::placeholder {
+
+    color: #666666;
+
+}
+
+
+.search-btn {
+
+    height: 46px;
+
+    padding: 0 25px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    color: white;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #050505,
+            #555555,
+            #111111
+        );
+
+    font-weight: 800;
+
+    transition: 0.25s;
+
+}
+
+
+.search-btn:hover {
+
+    transform:
+        scale(1.04);
+
+}
+
+
+.random-btn {
+
+    height: 58px;
+
+    padding: 0 23px;
+
+    border: 2px solid #333333;
+
+    border-radius: 35px;
+
+    cursor: pointer;
+
+    color: #111111;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #b7b7b7,
+            #f2f2f2
+        );
+
+    font-weight: 800;
+
+    box-shadow:
+
+        0 8px 20px
+        rgba(0,0,0,0.15);
+
+    transition: 0.25s;
+
+}
+
+
+.random-btn:hover {
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+/* =========================================
+   STATUS MESSAGE
+========================================= */
+
+.status-message {
+
+    display: none;
+
+    width: 100%;
+
+    padding: 16px;
+
+    margin-bottom: 25px;
+
+    text-align: center;
+
+    border-radius: 18px;
+
+    color: #333333;
+
+    background: #eeeeee;
+
+    border: 1px solid #999999;
+
+    font-weight: 700;
+
+}
+
+
+.status-message.show {
+
+    display: block;
+
+}
+
+
+/* =========================================
+   LOADER
+========================================= */
+
+.loader-container {
+
+    display: none;
+
+    text-align: center;
+
+    padding: 60px;
+
+}
+
+
+.loader-container.show {
+
+    display: block;
+
+}
+
+
+.loader-circle {
+
+    width: 55px;
+
+    height: 55px;
+
+    margin: auto;
+
+    border-radius: 50%;
+
+    border:
+
+        6px solid #d0d0d0;
+
+    border-top-color: #111111;
+
+    border-right-color: #777777;
+
+    animation:
+
+        spin 0.8s linear infinite;
+
+}
+
+
+.loader-container p {
+
+    margin-top: 15px;
+
+    color: #444444;
+
+    font-weight: 700;
+
+}
+
+
+@keyframes spin {
+
+    to {
+
+        transform:
+            rotate(360deg);
+
+    }
+
+}
+
+
+/* =========================================
+   RECIPE CONTAINER
+========================================= */
+
+.recipe-container {
+
+    display: none;
+
+    grid-template-columns:
+        0.85fr 1.15fr;
+
+    gap: 45px;
+
+    padding: 40px;
+
+    border-radius: 35px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            rgba(255,255,255,0.95),
+            rgba(190,190,190,0.95),
+            rgba(245,245,245,0.95)
+        );
+
+    border:
+
+        2px solid #777777;
+
+    box-shadow:
+
+        0 25px 60px
+        rgba(0,0,0,0.25),
+
+        inset 5px 5px 15px
+        rgba(255,255,255,0.7),
+
+        inset -5px -5px 15px
+        rgba(0,0,0,0.15);
+}
+
+
+.recipe-container.show {
+
+    display: grid;
+
+    animation:
+        appear 0.5s ease;
+
+}
+
+
+@keyframes appear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.recipe-image-section {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+.image-ring {
+
+    width: min(400px, 100%);
+
+    aspect-ratio: 1;
+
+    padding: 13px;
+
+    border-radius: 50%;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #707070,
+            #eeeeee,
+            #555555
+        );
+
+    box-shadow:
+
+        8px 8px 20px
+        rgba(0,0,0,0.3),
+
+        inset 5px 5px 10px
+        rgba(255,255,255,0.8),
+
+        inset -5px -5px 10px
+        rgba(0,0,0,0.4);
+}
+
+
+.image-ring img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+
+    border:
+
+        5px solid #181818;
+
+}
+
+
+/* =========================================
+   FAVORITE
+========================================= */
+
+.favorite-button-container {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-top: 18px;
+
+}
+
+
+.favorite-btn {
+
+    width: 48px;
+
+    height: 48px;
+
+    border-radius: 50%;
+
+    border: 2px solid #555555;
+
+    cursor: pointer;
+
+    font-size: 25px;
+
+    color: #111111;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #a9a9a9,
+            #f3f3f3
+        );
+
+    transition: 0.25s;
+
+}
+
+
+.favorite-btn.active {
+
+    color: white;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #111111,
+            #555555,
+            #050505
+        );
+
+}
+
+
+#favoriteText {
+
+    color: #444444;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+}
+
+
+/* =========================================
+   RECIPE HEADING
+========================================= */
+
+.small-label {
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 3px;
+
+    color: #666666;
+
+}
+
+
+.recipe-heading h2 {
+
+    margin-top: 8px;
+
+    font-size: clamp(
+        30px,
+        4vw,
+        48px
+    );
+
+    line-height: 1.1;
+
+    color: #111111;
+
+}
+
+
+/* =========================================
+   META
+========================================= */
+
+.recipe-meta {
+
+    display: flex;
+
+    gap: 12px;
+
+    margin: 22px 0 30px;
+
+}
+
+
+.meta-item {
+
+    min-width: 130px;
+
+    padding: 13px 17px;
+
+    border-radius: 20px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #fafafa,
+            #bcbcbc
+        );
+
+    border:
+
+        1px solid #777777;
+
+    box-shadow:
+
+        inset 2px 2px 5px
+        rgba(255,255,255,0.7);
+}
+
+
+.meta-item span {
+
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 1.5px;
+
+    color: #666666;
+
+    font-weight: 900;
+
+}
+
+
+.meta-item strong {
+
+    display: block;
+
+    margin-top: 4px;
+
+    color: #111111;
+
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.section-heading {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.section-circle {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #888888,
+            #eeeeee
+        );
+
+    border:
+
+        1px solid #555555;
+
+    box-shadow:
+
+        3px 3px 8px
+        rgba(0,0,0,0.2),
+
+        inset 2px 2px 5px
+        rgba(255,255,255,0.8);
+}
+
+
+.section-heading h3 {
+
+    color: #171717;
+
+    font-size: 21px;
+
+}
+
+
+.instruction-heading {
+
+    margin-top: 35px;
+
+}
+
+
+/* =========================================
+   INGREDIENTS
+========================================= */
+
+.ingredients-list {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 9px;
+
+    list-style: none;
+
+}
+
+
+.ingredients-list li {
+
+    padding: 11px 13px;
+
+    border-radius: 14px;
+
+    color: #222222;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #d1d1d1
+        );
+
+    border:
+
+        1px solid #999999;
+
+    font-size: 13px;
+
+    box-shadow:
+
+        2px 2px 6px
+        rgba(0,0,0,0.1);
+}
+
+
+.ingredients-list li::before {
+
+    content: "•";
+
+    margin-right: 7px;
+
+    font-weight: 900;
+
+}
+
+
+/* =========================================
+   COPY BUTTON
+========================================= */
+
+.copy-btn {
+
+    margin-top: 15px;
+
+    padding: 11px 17px;
+
+    border-radius: 25px;
+
+    border: 1px solid #555555;
+
+    color: #111111;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #bcbcbc
+        );
+
+    cursor: pointer;
+
+    font-weight: 800;
+
+}
+
+
+.copy-message {
+
+    display: none;
+
+    margin-top: 8px;
+
+    color: #333333;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+
+.copy-message.show {
+
+    display: block;
+
+}
+
+
+/* =========================================
+   INSTRUCTIONS
+========================================= */
+
+.instructions {
+
+    padding: 20px;
+
+    border-radius: 20px;
+
+    color: #333333;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #dddddd
+        );
+
+    border-left:
+
+        5px solid #222222;
+
+    line-height: 1.8;
+
+    font-size: 14px;
+
+    white-space: pre-line;
+
+}
+
+
+/* =========================================
+   ACTIONS
+========================================= */
+
+.recipe-actions {
+
+    margin-top: 25px;
+
+}
+
+
+.youtube-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 13px 22px;
+
+    border-radius: 30px;
+
+    color: white;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #050505,
+            #555555,
+            #111111
+        );
+
+    text-decoration: none;
+
+    font-weight: 800;
+
+    transition: 0.25s;
+
+}
+
+
+.youtube-btn:hover {
+
+    transform:
+        translateY(-3px);
+
+}
+
+
+/* =========================================
+   WELCOME
+========================================= */
+
+.welcome-screen {
+
+    padding: 65px 20px;
+
+    text-align: center;
+
+}
+
+
+.welcome-circle {
+
+    width: 110px;
+
+    height: 110px;
+
+    margin: auto;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    font-size: 45px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #888888,
+            #eeeeee,
+            #666666
+        );
+
+    border:
+
+        4px solid #333333;
+
+    box-shadow:
+
+        8px 8px 20px
+        rgba(0,0,0,0.25),
+
+        inset 5px 5px 12px
+        rgba(255,255,255,0.8);
+}
+
+
+.welcome-screen h2 {
+
+    margin-top: 25px;
+
+    color: #111111;
+
+    font-size: 28px;
+
+}
+
+
+.welcome-screen p {
+
+    max-width: 500px;
+
+    margin: 10px auto;
+
+    color: #555555;
+
+    line-height: 1.6;
+
+}
+
+
+/* =========================================
+   FAVORITES
+========================================= */
+
+.favorites-section {
+
+    margin-top: 60px;
+
+    padding-top: 35px;
+
+    border-top:
+
+        1px solid #888888;
+
+}
+
+
+.favorites-title {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.favorites-title span {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    color: white;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #050505,
+            #666666
+        );
+
+}
+
+
+.favorites-title h2 {
+
+    font-size: 24px;
+
+}
+
+
+.favorites-list {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fit,
+            minmax(200px, 1fr)
+        );
+
+    gap: 15px;
+
+}
+
+
+.favorite-card {
+
+    padding: 12px;
+
+    border-radius: 20px;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #c7c7c7
+        );
+
+    border:
+
+        1px solid #777777;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+
+}
+
+
+.favorite-card:hover {
+
+    transform:
+        translateY(-4px);
+
+}
+
+
+.favorite-card img {
+
+    width: 100%;
+
+    height: 150px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+}
+
+
+.favorite-card h3 {
+
+    margin-top: 10px;
+
+    font-size: 15px;
+
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+
+    padding: 35px;
+
+    text-align: center;
+
+    color: #555555;
+
+    background: #eeeeee;
+
+    border-top:
+        1px solid #999999;
+
+}
+
+
+.footer-circle {
+
+    width: 45px;
+
+    height: 45px;
+
+    margin: 0 auto 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background:
+
+        linear-gradient(
+            145deg,
+            #ffffff,
+            #777777
+        );
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .search-section {
+
+        flex-direction: column;
+
+    }
+
+
+    .search-box {
+
+        width: 100%;
+
+    }
+
+
+    .random-btn {
+
+        width: 100%;
+
+    }
+
+
+    .recipe-container {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .image-ring {
+
+        width: min(
+            380px,
+            80vw
+        );
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .header {
+
+        padding: 35px 15px;
+
+    }
+
+
+    .header h1 {
+
+        font-size: 30px;
+
+        letter-spacing: 3px;
+
+    }
+
+
+    .container {
+
+        width: 94%;
+
+        padding-top: 30px;
+
+    }
+
+
+    .search-box {
+
+        height: auto;
+
+        min-height: 55px;
+
+        flex-wrap: wrap;
+
+        padding: 7px;
+
+    }
+
+
+    .search-box input {
+
+        min-width: 120px;
+
+    }
+
+
+    .search-btn {
+
+        height: 42px;
+
+    }
+
+
+    .recipe-container {
+
+        padding: 22px;
+
+        border-radius: 25px;
+
+    }
+
+
+    .recipe-meta {
+
+        flex-direction: column;
+
+    }
+
+
+    .meta-item {
+
+        width: 100%;
+
+    }
+
+
+    .ingredients-list {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .recipe-heading h2 {
+
+        font-size: 31px;
+
+    }
+
+
+    .instructions {
+
+        font-size: 13px;
+
+    }
+
+}

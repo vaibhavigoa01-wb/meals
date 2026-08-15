@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Metallic Recipe Finder</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         BACKGROUND DECORATION
+    ====================================== -->
+
+    <div class="circle circle-one"></div>
+    <div class="circle circle-two"></div>
+    <div class="circle circle-three"></div>
+
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header class="header">
+
+        <div class="logo-circle">
+
+            <span>🍴</span>
+
+        </div>
+
+        <h1>
+            RECIPE<span>FINDER</span>
+        </h1>
+
+        <p>
+            Discover delicious recipes from around the world
+        </p>
+
+    </header>
+
+
+
+    <!-- =====================================
+         MAIN
+    ====================================== -->
+
+    <main class="container">
+
+
+        <!-- =====================================
+             SEARCH SECTION
+        ====================================== -->
+
+        <section class="search-section">
+
+            <div class="search-box">
+
+                <span class="search-icon">
+                    🔍
+                </span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search for a meal... e.g. Chicken, Pasta, Pizza"
+                >
+
+                <button
+                    id="searchBtn"
+                    class="search-btn"
+                >
+                    Search
+                </button>
+
+            </div>
+
+
+            <button
+                id="randomBtn"
+                class="random-btn"
+            >
+                <span>🎲</span>
+                Random Recipe
+            </button>
+
+        </section>
+
+
+
+        <!-- =====================================
+             STATUS AREA
+        ====================================== -->
+
+        <div
+            id="statusMessage"
+            class="status-message"
+        ></div>
+
+
+
+        <!-- =====================================
+             LOADING
+        ====================================== -->
+
+        <div
+            id="loader"
+            class="loader-container"
+        >
+
+            <div class="loader-circle"></div>
+
+            <p>
+                Finding your recipe...
+            </p>
+
+        </div>
+
+
+
+        <!-- =====================================
+             RECIPE RESULT
+        ====================================== -->
+
+        <section
+            id="recipeContainer"
+            class="recipe-container"
+        >
+
+
+            <!-- RECIPE IMAGE -->
+
+            <div class="recipe-image-section">
+
+                <div class="image-ring">
+
+                    <img
+                        id="mealImage"
+                        src=""
+                        alt="Recipe"
+                    >
+
+                </div>
+
+
+                <div class="favorite-button-container">
+
+                    <button
+                        id="favoriteBtn"
+                        class="favorite-btn"
+                    >
+                        ♡
+                    </button>
+
+                    <span id="favoriteText">
+                        Add to Favorites
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RECIPE DETAILS -->
+
+            <div class="recipe-details">
+
+
+                <!-- NAME -->
+
+                <div class="recipe-heading">
+
+                    <span class="small-label">
+                        TODAY'S RECIPE
+                    </span>
+
+                    <h2 id="mealName">
+                        Recipe Name
+                    </h2>
+
+                </div>
+
+
+
+                <!-- META -->
+
+                <div class="recipe-meta">
+
+                    <div class="meta-item">
+
+                        <span>
+                            CATEGORY
+                        </span>
+
+                        <strong id="mealCategory">
+                            -
+                        </strong>
+
+                    </div>
+
+
+                    <div class="meta-item">
+
+                        <span>
+                            CUISINE
+                        </span>
+
+                        <strong id="mealArea">
+                            -
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =================================
+                     INGREDIENTS
+                ================================== -->
+
+                <div class="section-heading">
+
+                    <div class="section-circle">
+                        🧂
+                    </div>
+
+                    <h3>
+                        Ingredients
+                    </h3>
+
+                </div>
+
+
+                <ul
+                    id="ingredientsList"
+                    class="ingredients-list"
+                ></ul>
+
+
+                <button
+                    id="copyIngredientsBtn"
+                    class="copy-btn"
+                >
+                    📋 Copy Ingredients
+                </button>
+
+
+                <div
+                    id="copyMessage"
+                    class="copy-message"
+                >
+                    ✓ Ingredients copied!
+                </div>
+
+
+
+                <!-- =================================
+                     INSTRUCTIONS
+                ================================== -->
+
+                <div class="section-heading instruction-heading">
+
+                    <div class="section-circle">
+                        👨‍🍳
+                    </div>
+
+                    <h3>
+                        Cooking Instructions
+                    </h3>
+
+                </div>
+
+
+                <div
+                    id="instructions"
+                    class="instructions"
+                >
+                </div>
+
+
+
+                <!-- =================================
+                     ACTION BUTTONS
+                ================================== -->
+
+                <div
+                    id="recipeActions"
+                    class="recipe-actions"
+                >
+
+                    <a
+                        id="youtubeBtn"
+                        href="#"
+                        target="_blank"
+                        class="youtube-btn"
+                    >
+                        ▶ Watch Tutorial
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             WELCOME SCREEN
+        ====================================== -->
+
+        <section
+            id="welcomeScreen"
+            class="welcome-screen"
+        >
+
+            <div class="welcome-circle">
+
+                🍽️
+
+            </div>
+
+            <h2>
+                What are you craving?
+            </h2>
+
+            <p>
+                Search for your favorite meal or
+                let us surprise you with a random recipe.
+            </p>
+
+        </section>
+
+
+
+        <!-- =====================================
+             FAVORITES
+        ====================================== -->
+
+        <section
+            id="favoritesSection"
+            class="favorites-section"
+        >
+
+            <div class="favorites-title">
+
+                <span>
+                    ♡
+                </span>
+
+                <h2>
+                    Your Favorites
+                </h2>
+
+            </div>
+
+
+            <div
+                id="favoritesList"
+                class="favorites-list"
+            ></div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <div class="footer-circle">
+            🍴
+        </div>
+
+        <p>
+            Recipe Finder • Powered by TheMealDB
+        </p>
+
+    </footer>
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
